@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Weekly "next research theme" proposal as a GitHub issue, generated on the gx10
-# box with a local LLM (gpt-oss:120b, reasoning on). Replaces the cloud GitHub
+# box with a local LLM (gpt-oss:20b, reasoning on). Replaces the cloud GitHub
 # Action (OpenAI) — same idea, zero API cost.
 #
 # Flow: build prompt (generate_weekly_goal_issue.py) -> local LLM -> parse title
@@ -14,7 +14,7 @@ REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_DIR"
 
 OLLAMA_URL="${OLLAMA_URL:-http://localhost:11434}"
-MODEL="${OLLAMA_GOAL_MODEL:-gpt-oss:120b}"
+MODEL="${OLLAMA_GOAL_MODEL:-gpt-oss:20b}"
 THINK="${OLLAMA_THINK:-true}"
 TIMEOUT="${OLLAMA_TIMEOUT:-1800}"
 
